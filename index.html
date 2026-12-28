@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VANTA AUTO — детейлинг в Москве</title>
+<link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+<meta name="description" content="Демонстрационный сайт студии детейлинга: услуги, цены, примеры работ и расчёт стоимости.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600&family=Sofia+Sans+Extra+Condensed:wght@700;800&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<a href="#main">К содержимому</a>
+<header>
+<a href="#top">VANTA AUTO</a>
+<button type="button" aria-expanded="false" aria-controls="nav">Меню</button>
+<nav id="nav" aria-label="Основная"><ul><li><a href="#about">О студии</a></li><li><a href="#services">Услуги</a></li><li><a href="#prices">Цены</a></li><li><a href="#works">Работы</a></li><li><a href="#process">Этапы</a></li><li><a href="#contacts">Контакты</a></li></ul></nav>
+<img class="logo" src="assets/img/logo.svg" alt="" width="48" height="48">
+</header>
+<main id="main">
+<section id="top" aria-labelledby="hero-title">
+<p>Студия детейлинга в Москве</p>
+<h1 id="hero-title">Совершенство в каждой детали</h1>
+<p>Уход, восстановление и защита кузова и салона по понятной цене.</p>
+<a href="#calculator">Рассчитать стоимость</a> <a href="#contacts">Связаться</a>
+<img src="assets/img/complex.webp" alt="Капот тёмного автомобиля до и после полировки" width="1147" height="860" fetchpriority="high">
+</section>
+<section id="about">
+<h2>О студии</h2>
+<p>VANTA AUTO — концепция студии, где объём работ подбирают по состоянию конкретного автомобиля и объясняют до начала.</p>
+<p><small>Учебный демонстрационный проект, не действующий бизнес.</small></p>
+</section>
+<section id="services">
+<h2>Услуги</h2>
+<article>
+<img src="assets/img/ceramic.webp" alt="Керамическое покрытие: демонстрационное изображение" width="504" height="780" loading="lazy">
+<h3>Керамическое покрытие</h3>
+<p>Защитный слой на лакокрасочном покрытии.</p>
+<ul><li>Выраженный блеск</li><li>Проще мыть</li></ul>
+<p>от <span data-price-of="ceramic">22 000 ₽</span></p>
+<a href="#calculator" data-service="ceramic">Рассчитать</a>
+</article>
+<article>
+<img src="assets/img/polish.webp" alt="Полировка кузова: демонстрационное изображение" width="1024" height="1024" loading="lazy">
+<h3>Полировка кузова</h3>
+<p>Коррекция покрытия и восстановление глубины цвета.</p>
+<ul><li>Меньше мелких царапин</li><li>Чёткие отражения</li></ul>
+<p>от <span data-price-of="polish">18 000 ₽</span></p>
+<a href="#calculator" data-service="polish">Рассчитать</a>
+</article>
+<article>
+<img src="assets/img/interior-card.webp" alt="Детейлинг интерьера / химчистка: демонстрационное изображение" width="491" height="368" loading="lazy">
+<h3>Детейлинг интерьера / химчистка</h3>
+<p>Очистка и уход за кожей, пластиком и тканью.</p>
+<ul><li>Бережные составы</li><li>Внимание к труднодоступным местам</li></ul>
+<p>от <span data-price-of="interior">13 000 ₽</span></p>
+<a href="#calculator" data-service="interior">Рассчитать</a>
+</article>
+<article>
+<img src="assets/img/ppf.webp" alt="Защитная плёнка PPF: демонстрационное изображение" width="1200" height="675" loading="lazy">
+<h3>Защитная плёнка PPF</h3>
+<p>Прозрачная плёнка на уязвимых зонах или всём кузове.</p>
+<ul><li>Защита от мелких сколов</li><li>Сохраняет вид покрытия</li></ul>
+<p>от <span data-price-of="ppf">55 000 ₽</span></p>
+<a href="#calculator" data-service="ppf">Рассчитать</a>
+</article>
+<article>
+<img src="assets/img/complex.webp" alt="Комплексный уход: демонстрационное изображение" width="1147" height="860" loading="lazy">
+<h3>Комплексный уход</h3>
+<p>Мойка, очистка кузова и несколько процедур за один визит.</p>
+<ul><li>Единый план работ</li><li>Подбор под состояние авто</li></ul>
+<p>Стоимость зависит от набора процедур</p>
+<a href="#calculator">Рассчитать</a>
+</article>
+</section>
+<section id="prices">
+<h2>Прайс-лист</h2>
+<table><thead><tr><th scope="col">Услуга</th><th scope="col">Цена</th></tr></thead><tbody>
+<tr><th scope="row">Детейлинг-мойка</th><td data-price="wash" data-value="3000">от 3 000 ₽</td></tr>
+<tr><th scope="row">Полировка кузова</th><td data-price="polish" data-value="18000">от 18 000 ₽</td></tr>
+<tr><th scope="row">Керамическое покрытие</th><td data-price="ceramic" data-value="22000">от 22 000 ₽</td></tr>
+<tr><th scope="row">Химчистка салона</th><td data-price="interior" data-value="13000">от 13 000 ₽</td></tr>
+<tr><th scope="row">Защитная плёнка PPF</th><td data-price="ppf" data-value="55000">от 55 000 ₽</td></tr>
+</tbody></table>
+<p>Цены демонстрационные. Итог зависит от класса и состояния автомобиля и объёма работ.</p>
+<div id="calculator">
+<h3>Предварительный расчёт</h3>
+<fieldset><legend>Класс автомобиля</legend>
+<label><input type="radio" name="class" value="1" checked> Седан</label>
+<label><input type="radio" name="class" value="1.2"> Бизнес-класс</label>
+<label><input type="radio" name="class" value="1.35"> Кроссовер / SUV</label>
+</fieldset>
+<fieldset><legend>Услуги</legend>
+<label><input type="checkbox" name="services" value="wash"> Детейлинг-мойка</label>
+<label><input type="checkbox" name="services" value="polish"> Полировка кузова</label>
+<label><input type="checkbox" name="services" value="ceramic"> Керамическое покрытие</label>
+<label><input type="checkbox" name="services" value="interior"> Химчистка салона</label>
+<label><input type="checkbox" name="services" value="ppf"> Защитная плёнка PPF</label>
+</fieldset>
+<p>Предварительная стоимость: <output id="total">выберите услуги</output></p>
+<a href="#request" id="to-form">Перенести в заявку</a>
+</div>
+</section>
+<section id="works">
+<h2>Примеры работ</h2>
+<p>Демонстрационные изображения, не клиентские кейсы.</p>
+<div role="group" aria-label="Фильтр работ"><button type="button" data-filter="all" aria-pressed="true">Все</button><button type="button" data-filter="polish" aria-pressed="false">Полировка</button><button type="button" data-filter="ceramic" aria-pressed="false">Керамика</button><button type="button" data-filter="interior" aria-pressed="false">Интерьер</button><button type="button" data-filter="ppf" aria-pressed="false">PPF</button><button type="button" data-filter="complex" aria-pressed="false">Комплексные работы</button></div>
+<ul>
+<li data-category="polish"><button type="button" data-lightbox aria-label="Увеличить: Полировка"><img src="assets/img/polish.webp" alt="Полировка: демонстрационный пример" width="1024" height="1024" loading="lazy"></button></li>
+<li data-category="ceramic"><button type="button" data-lightbox aria-label="Увеличить: Керамика"><img src="assets/img/ceramic.webp" alt="Керамика: демонстрационный пример" width="504" height="780" loading="lazy"></button></li>
+<li data-category="interior"><button type="button" data-lightbox aria-label="Увеличить: Интерьер"><img src="assets/img/interior.webp" alt="Интерьер: демонстрационный пример" width="1024" height="780" loading="lazy"></button></li>
+<li data-category="ppf"><button type="button" data-lightbox aria-label="Увеличить: PPF"><img src="assets/img/ppf.webp" alt="PPF: демонстрационный пример" width="1200" height="675" loading="lazy"></button></li>
+<li data-category="complex"><button type="button" data-lightbox aria-label="Увеличить: Комплексные работы"><img src="assets/img/complex.webp" alt="Комплексные работы: демонстрационный пример" width="1147" height="860" loading="lazy"></button></li>
+</ul>
+<figure id="compare">
+<div><img src="assets/img/before.webp" alt="До: круговые царапины на капоте" width="568" height="770" loading="lazy"><span>До</span></div>
+<div><img src="assets/img/after.webp" alt="После: ровный блеск капота" width="568" height="770" loading="lazy"><span>После</span></div>
+<label for="compare-range">Положение разделителя</label>
+<input id="compare-range" type="range" min="0" max="100" value="50">
+<figcaption>Демонстрационная симуляция сравнения: кадр «После» получен отражением второй половины капота.</figcaption>
+</figure>
+<dialog id="lightbox" aria-label="Просмотр изображения">
+<img src="assets/img/complex.webp" alt="">
+<button type="button" data-prev>Назад</button><button type="button" data-next>Вперёд</button><button type="button" data-close>Закрыть</button>
+</dialog>
+</section>
+<section id="advantages">
+<h2>Преимущества</h2>
+<ul>
+<li>Индивидуальный подход к состоянию автомобиля</li>
+<li>Специализированные материалы и оборудование</li>
+<li>Прозрачное объяснение услуг и стоимости</li>
+<li>Контроль качества и внимание к деталям</li>
+</ul>
+</section>
+<section id="process">
+<h2>Этапы работы</h2>
+<ol><li>Первичное обращение</li><li>Консультация</li><li>Оценка автомобиля</li><li>Согласование стоимости</li><li>Выполнение работ</li><li>Приём результата</li></ol>
+</section>
+<section id="contacts">
+<h2>Контакты и заявка</h2>
+<address>
+<p>Телефон: <a href="tel:+70000000000">+7 (000) 000-00-00 (демо)</a></p>
+<p>Telegram: <span data-telegram>демо-контакт, не подключён</span></p>
+<p>Адрес: Москва, демонстрационный адрес. <a href="https://yandex.ru/maps/213/moscow/">Москва на карте</a></p>
+<p>График: ежедневно 10:00–20:00 (демо)</p>
+</address>
+<form id="request" method="dialog">
+<p><small>Демо-форма: данные никуда не отправляются и не сохраняются.</small></p>
+<p><label for="name">Имя <small>(обязательно)</small></label><input type="text" id="name" name="name" required autocomplete="name" aria-describedby="name-error"><span id="name-error" data-error></span></p>
+<p><label for="phone">Телефон <small>(обязательно)</small></label><input id="phone" name="phone" required type="tel" autocomplete="tel" aria-describedby="phone-error"><span id="phone-error" data-error></span></p>
+<p><label for="brand">Марка автомобиля <small>(обязательно)</small></label><input type="text" id="brand" name="brand" required  aria-describedby="brand-error"><span id="brand-error" data-error></span></p>
+<p><label for="model">Модель автомобиля <small>(обязательно)</small></label><input type="text" id="model" name="model" required  aria-describedby="model-error"><span id="model-error" data-error></span></p>
+<p><label for="service">Интересующая услуга <small>(обязательно)</small></label><select id="service" name="service" required aria-describedby="service-error"><option value="">Выберите</option><option value="wash">Детейлинг-мойка</option><option value="polish">Полировка кузова</option><option value="ceramic">Керамическое покрытие</option><option value="interior">Химчистка салона</option><option value="ppf">Защитная плёнка PPF</option><option value="complex">Комплексный уход</option></select><span id="service-error" data-error></span></p>
+<p><label for="comment">Комментарий (необязательно)</label><textarea id="comment" name="comment" rows="4"></textarea></p>
+<input type="hidden" name="calculation">
+<p id="calculation-summary" hidden></p>
+<button type="submit">Отправить заявку</button>
+<p role="status" id="form-status"></p>
+</form>
+</section>
+</main>
+<footer><p>VANTA AUTO, учебный проект</p><a href="privacy.html">Политика конфиденциальности</a></footer>
+</body>
+</html>
